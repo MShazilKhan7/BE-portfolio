@@ -69,9 +69,7 @@ export const content = {
   cvUrl: null as string | null,
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://portfoliofatimaahsan.netlify.app"),
+    "https://fatimaahsan.vercel.app",
   seo: {
     title: "Fatima Ahsan | Biomedical Engineer & Healthcare AI",
     description:

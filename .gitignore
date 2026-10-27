@@ -9,3 +9,6 @@ outputs/
 .vercel/
 preview.png
 workflow-preview.png
+
+.vercel
+.env*
