@@ -7,18 +7,6 @@ export function Navigation() {
   const [dark, setDark] = useState(false);
   const [active, setActive] = useState("");
   useEffect(() => {
-    const media = matchMedia("(prefers-color-scheme: dark)");
-    const sync = () => {
-      let saved = null;
-      try {
-        saved = localStorage.getItem("theme");
-      } catch {}
-      const next = saved ? saved === "dark" : media.matches;
-      document.documentElement.classList.toggle("dark", next);
-      setDark(next);
-    };
-    sync();
-    media.addEventListener("change", sync);
     const observer = new IntersectionObserver(
       (entries) => {
         for (const e of entries) if (e.isIntersecting) setActive(e.target.id);
@@ -30,7 +18,6 @@ export function Navigation() {
       .forEach((s) => observer.observe(s));
     return () => {
       observer.disconnect();
-      media.removeEventListener("change", sync);
     };
   }, []);
   useEffect(() => {
@@ -48,9 +35,6 @@ export function Navigation() {
     const next = !dark;
     setDark(next);
     document.documentElement.classList.toggle("dark", next);
-    try {
-      localStorage.setItem("theme", next ? "dark" : "light");
-    } catch {}
   }
   return (
     <header className="header">

@@ -33,17 +33,13 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
 };
-const themeScript = `try{document.documentElement.classList.toggle('dark',localStorage.getItem('theme')?localStorage.getItem('theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches)}catch{}`;
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
+    <html lang="en">
       <body className={geist.variable}>
         <a href="#main-content" className="skip-link">
           Skip to content

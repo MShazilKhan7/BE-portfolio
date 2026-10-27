@@ -54,7 +54,7 @@ The experience entries use locally hosted logos in `public/logos/`, downloaded f
 
 Edit the CSS custom properties at the top of `app/globals.css`. `--accent` controls links, highlights, and buttons; `--accent-soft` controls pale backgrounds. Set corresponding values under `.dark` and check AA contrast in both themes. Tailwind utilities are available alongside the semantic shared styles. Geist is self-hosted by `next/font` after build; initial font retrieval requires network access.
 
-The theme defaults to the operating system preference and responds to system changes until the visitor chooses a theme. A stored override persists between visits. An early script prevents a theme flash. Motion respects reduced-motion settings. Navigation supports Escape on mobile, active sections, visible focus, and keyboard access. Email copy failure shows a manual-copy instruction.
+Every page visit starts in the white/light theme, regardless of operating-system preference or previously stored theme settings. Visitors can switch to dark mode for the current visit using the theme toggle. Motion respects reduced-motion settings. Navigation supports Escape on mobile, active sections, visible focus, and keyboard access. Email copy failure shows a manual-copy instruction.
 
 ## Deploy
 
