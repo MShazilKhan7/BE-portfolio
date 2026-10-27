@@ -66,7 +66,7 @@ Connect the repository, set build command `npm run build`, publish directory `ou
 
 ### Vercel
 
-Import the private GitHub repository into your Vercel account and choose Next.js. `vercel.json` sets `npm ci`, `npm run build`, and the static `out` directory. Keep repository visibility private; the production Vercel site can be public independently. Subsequent pushes to the connected production branch trigger deployments.
+Import the private GitHub repository into your Vercel account and choose Next.js. `vercel.json` sets `npm ci` and `npm run build`; Vercel’s Next.js adapter detects the build output automatically. Keep repository visibility private; the production Vercel site can be public independently. Subsequent pushes to a connected production branch trigger deployments once the Vercel GitHub app has access to the repository.
 
 Metadata defaults to the requested production address, `https://fatimaahsan.vercel.app`. Set `NEXT_PUBLIC_SITE_URL` to your full HTTPS origin if you need an explicit custom-domain override. Production build output is separate from the development cache.
 
