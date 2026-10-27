@@ -4,6 +4,7 @@ ul {
   list-style: disc;
 }
 :root {
+  --anchor-offset: 108px;
   --bg: #f8f9fc;
   --surface: #fff;
   --ink: #232c3d;
@@ -31,7 +32,7 @@ ul {
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: var(--anchor-offset);
 }
 body {
   margin: 0;
@@ -451,10 +452,6 @@ h3 {
   display: flex;
   flex-direction: column;
 }
-.project:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px #00000008;
-}
 .project-body {
   padding: 26px;
   display: flex;
@@ -844,6 +841,9 @@ h3 {
   }
 }
 @media (max-width: 900px) {
+  :root {
+    --anchor-offset: 88px;
+  }
   .container,
   .nav-wrap {
     width: calc(100% - 40px);
@@ -1113,13 +1113,6 @@ h3 {
     to {
       opacity: 1;
       transform: translateY(0);
-    }
-  }
-  @supports (animation-timeline: view()) {
-    .section-heading {
-      animation: enter linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 80%;
     }
   }
 }
@@ -1598,5 +1591,75 @@ h3 {
   }
   .workflow-image .external {
     font-size: 14px;
+  }
+}
+/* Small, one-shot motion: no scroll handlers, looping effects, or persistent layers. */
+@media (prefers-reduced-motion: no-preference) {
+  .motion-enter {
+    animation: soft-reveal 440ms cubic-bezier(0.2, 0.65, 0.3, 1) backwards;
+  }
+  @keyframes soft-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .nav a,
+  .icon-button,
+  .socials a,
+  .copy-button {
+    transition:
+      color 160ms ease,
+      background-color 160ms ease;
+  }
+  .external > svg:last-of-type {
+    transition: transform 180ms ease;
+  }
+  .nav.open {
+    animation: menu-reveal 180ms ease-out backwards;
+  }
+  @keyframes menu-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(-5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .card {
+    transition:
+      transform 180ms ease,
+      border-color 180ms ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .external:hover > svg:last-of-type,
+  .external:focus-visible > svg:last-of-type {
+    transform: translate(2px, -2px);
+  }
+}
+@media print {
+  .motion-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card:hover,
+  .button:hover,
+  .external:hover > svg:last-of-type,
+  .external:focus-visible > svg:last-of-type {
+    transform: none;
   }
 }

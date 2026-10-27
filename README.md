@@ -56,6 +56,8 @@ Edit the CSS custom properties at the top of `app/globals.css`. `--accent` contr
 
 Every page visit starts in the white/light theme, regardless of operating-system preference or previously stored theme settings. Visitors can switch to dark mode for the current visit using the theme toggle. Motion respects reduced-motion settings. Navigation supports Escape on mobile, active sections, visible focus, and keyboard access. Email copy failure shows a manual-copy instruction.
 
+Subtle entrances use one shared IntersectionObserver and run once per element with short opacity/transform animations. Content remains visible without JavaScript. Hover effects apply to mouse/trackpad devices, and native smooth scrolling accounts for the sticky header. Reduced-motion preferences disable entrances, transitions, and animated scrolling. No animation or scrolling library is loaded.
+
 ## Deploy
 
 Set `siteUrl` in `data/content.ts` to the final domain before deploying so canonical social URLs and structured data match the host.

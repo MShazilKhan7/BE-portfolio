@@ -12,9 +12,11 @@ import {
 } from "@/components/sections/portfolio";
 import { personSchema } from "@/lib/seo";
 import { Research } from "@/components/sections/research";
+import { MotionEnhancements } from "@/components/motion-enhancements";
 export default function Home() {
   return (
     <>
+      <MotionEnhancements />
       <Navigation />
       <main id="main-content" className="container">
         <Hero />
