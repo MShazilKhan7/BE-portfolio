@@ -1,0 +1,9 @@
+.git
+.next
+.next-build
+node_modules
+out
+outputs
+.openai
+preview.png
+workflow-preview.png
