@@ -97,7 +97,7 @@ export const content = {
     degree: "BS Biomedical Engineering",
     institution: "University of Engineering & Technology, Lahore",
     dates: "Dec 2022 – May 2026",
-    grade: "3.45/4.0",
+    grade: "3.446/4.0",
     coursework: [
       "Control Systems",
       "Signal Processing",
