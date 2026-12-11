@@ -53,8 +53,6 @@ export const content = {
   name: "Fatima Ahsan",
   initials: "FA",
   headline: "Biomedical Engineer building healthcare solutions with AI.",
-  heroIntro:
-    "At the intersection of engineering, intelligence, and better care.",
   status:
     "Mitacs Globalink Research Internship · IBME, University of New Brunswick · Jun – Sep 2026",
   contact: {
