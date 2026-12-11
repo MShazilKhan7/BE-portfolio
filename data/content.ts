@@ -83,8 +83,9 @@ export const content = {
     { id: "contact", label: "Contact" },
   ],
   about: [
-    "I am a Biomedical Engineering graduate drawn to problems where hardware, signal processing, and machine learning come together to create meaningful healthcare solutions. My work spans AI models for medical diagnostics and intelligent, adaptive rehabilitation technologies.",
-    "From June to September 2026, I was a Mitacs Globalink Research Intern at the Institute of Biomedical Engineering, University of New Brunswick, Canada, exploring curiosity-driven AI for spinal cord injury rehabilitation, alongside earlier research in AI-driven disease diagnostics from gene expression data.",
+      "I graduated in Biomedical Engineering from UET Lahore in 2026. I work on machine learning and AI for healthcare, mostly on the computational side. For my final year project, I predicted markers of major depressive disorder from gene expression data, which got me interested in genomics.",
+      "From June to September 2026, I was a Mitacs Globalink Research Intern at the Institute of Biomedical Engineering, University of New Brunswick, Canada, working on curiosity-driven AI for spinal cord injury rehabilitation. I want to keep building AI tools that help patients and doctors.",
+
   ],
   focus: [
     "Biomedical Instrumentation",
