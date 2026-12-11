@@ -37,7 +37,6 @@ export function Hero() {
           <span>{c.name.split(" ").slice(1).join(" ")}.</span>
         </h1>
         <p className="hero-headline">{c.headline}</p>
-        <p className="hero-intro">{c.heroIntro}</p>
         <div className="hero-buttons">
           <Button href="#projects">
             {c.ui.viewProjects} <ArrowDown size={17} />
@@ -117,10 +116,6 @@ export function About() {
             <strong>
               {c.ui.cgpa} {c.education.grade}
             </strong>
-          </div>
-          <div className="coursework">
-            <span>{c.ui.coursework}</span>
-            <p>{c.education.coursework.join(" · ")}</p>
           </div>
         </Card>
       </div>

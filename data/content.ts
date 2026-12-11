@@ -489,7 +489,6 @@ export const content = {
     focus: "AREAS OF FOCUS",
     education: "Education",
     cgpa: "CGPA",
-    coursework: "RELEVANT COURSEWORK",
     aboutEyebrow: "A little about me",
     projectsEyebrow: "Selected work",
     researchEyebrow: "Research",
